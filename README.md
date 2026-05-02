@@ -40,9 +40,9 @@ Links to the actual filed PRs/issues will be added below as they land.
 
 ## Filed artifacts
 
-- vLLM RFC PR: *(link will be added after filing)*
-- vLLM lightning_attn PR: *(link will be added after filing)*
-- FlashInfer fa2 paged-indexing bug: *(link will be added after filing)*
+- **vLLM RFC PR**: https://github.com/vllm-project/vllm/pull/41509
+- **vLLM lightning_attn PR**: https://github.com/vllm-project/vllm/pull/41508
+- **FlashInfer fa2 paged-indexing bug**: https://github.com/flashinfer-ai/flashinfer/issues/3219
 
 ## Pilot artifacts
 
